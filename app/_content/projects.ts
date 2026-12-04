@@ -17,6 +17,7 @@ export type Project = {
   results: string[]
   images: string[]
   partners: string[]
+  links?: { label: string; url: string }[]
 }
 
 type Locale = 'mk' | 'en'

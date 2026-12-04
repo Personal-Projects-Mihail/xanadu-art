@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowLeft, Calendar, Tag, Users, MapPin } from 'lucide-react'
+import { ArrowLeft, Calendar, Tag, Users, MapPin, ExternalLink } from 'lucide-react'
 import { getProjectBySlug, getProjectSlugs } from '@/app/_content/projects'
 import path from 'node:path'
 import { access } from 'node:fs/promises'
@@ -327,6 +327,30 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                     ))}
                   </ul>
                 </div>
+
+                {/* Links */}
+                {project.links && project.links.length > 0 ? (
+                  <div className="p-6 rounded-2xl bg-white border border-highlight/50">
+                    <h3 className="font-display font-semibold text-lg text-primary-dark mb-4">
+                      Корисни линкови
+                    </h3>
+                    <ul className="space-y-3">
+                      {project.links.map((link) => (
+                        <li key={link.url}>
+                          <a
+                            href={link.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-start gap-2 text-primary-dark hover:text-accent transition-colors"
+                          >
+                            <ExternalLink className="w-4 h-4 mt-1 shrink-0" aria-hidden="true" />
+                            <span className="font-medium underline underline-offset-2">{link.label}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
 
                 {/* CTA */}
                 <div className="p-6 rounded-2xl hero-gradient text-white">

@@ -30,6 +30,11 @@
       "Организации од Полска",
       "Организации од Турција",
       "Организации од Шпанија"
+    ],
+    "links": [
+      { "label": "Веб-страница на проектот", "url": "https://tsst-erasmus.vercel.app/" },
+      { "label": "EmpowerMe апликација – Google Play", "url": "https://play.google.com/store/apps/details?id=com.kod48.empowerme" },
+      { "label": "EmpowerMe апликација – App Store", "url": "https://apps.apple.com/us/app/empowerme-ai-companion/id6758266779" }
     ]
   }
   
