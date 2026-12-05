@@ -1,0 +1,42 @@
+{
+    "slug": "tackling-self-stigma-together-virtual",
+    "title": "Tackling Self-Stigma Together – Virtual Mobility",
+    "year": "2026",
+    "category": "Mental Health & Youth Work",
+    "location": "Online",
+    "participants": "All project partners from North Macedonia, Poland, Turkey, Curaçao, and Spain",
+    "description": "In January 2026, the partners of “Tackling Self-Stigma Together” met online for a virtual mobility on “Understanding AI: from basics to breakthroughs” and the role of AI in the EmpowerMe app.",
+    "fullDescription": "In January 2026, the partners of the “Tackling Self-Stigma Together” project met online for a virtual mobility (Virtual LTTA) on the theme “Understanding AI: from basics to breakthroughs”. 💻🌍\n\nThe session introduced the different types of artificial intelligence and explained the difference between rule-based and learning-based systems. 🧠 Participants then looked at how these ideas are used in practice in EmpowerMe, the mobile application developed within the project to help young people cope with self-stigma, including a look at the app's code and why the ChatGPT API, with its multilingual support, is a good fit for it. 📱✨\n\nThe session ended with an interactive Kahoot quiz that tested what everyone had learned about AI and the EmpowerMe app. 🎯🤝",
+    "objectives": [
+      "Build a shared understanding of AI, from the basics to recent breakthroughs",
+      "Explain the difference between rule-based and learning-based systems",
+      "Show how AI is used in the EmpowerMe app developed within the project",
+      "Keep the partnership connected between the in-person mobilities"
+    ],
+    "results": [
+      "Partners learned about the main types of AI and how they work",
+      "Partners saw how EmpowerMe is built and why the ChatGPT API suits it",
+      "Knowledge was reinforced through an interactive Kahoot quiz",
+      "Strengthened cooperation among all partners ahead of the final mobility in Poland"
+    ],
+    "images": [
+      "/projects/tackling-self-stigma-together-virtual/cover.jpg",
+      "/projects/tackling-self-stigma-together-virtual/01.jpg",
+      "/projects/tackling-self-stigma-together-virtual/02.jpg",
+      "/projects/tackling-self-stigma-together-virtual/03.jpg",
+      "/projects/tackling-self-stigma-together-virtual/04.jpg",
+      "/projects/tackling-self-stigma-together-virtual/05.jpg"
+    ],
+    "partners": [
+      "Organizations from North Macedonia",
+      "Organizations from Poland",
+      "Organizations from Turkey",
+      "Organizations from Curaçao",
+      "Organizations from Spain"
+    ],
+    "links": [
+      { "label": "Project website", "url": "https://tsst-erasmus.vercel.app/" },
+      { "label": "EmpowerMe app – Google Play", "url": "https://play.google.com/store/apps/details?id=com.kod48.empowerme" },
+      { "label": "EmpowerMe app – App Store", "url": "https://apps.apple.com/us/app/empowerme-ai-companion/id6758266779" }
+    ]
+  }
