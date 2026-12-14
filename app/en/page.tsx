@@ -41,9 +41,9 @@ const focusAreas = [
 ]
 
 const featuredProjectSlugs = [
+  'comics-for-climate-drawing-our-values-ohrid',
   'creative-care-preventing-compassion-fatigue',
   'tackling-self-stigma-together-poland',
-  'tackling-self-stigma-together-curacao',
 ] as const
 
 const values = [
