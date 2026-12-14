@@ -41,9 +41,9 @@ const focusAreas = [
 ]
 
 const featuredProjectSlugs = [
+  'creative-care-preventing-compassion-fatigue',
   'tackling-self-stigma-together-poland',
   'tackling-self-stigma-together-curacao',
-  'tackling-self-stigma-together-seville',
 ] as const
 
 const values = [
